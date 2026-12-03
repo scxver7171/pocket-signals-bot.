@@ -1,2 +1,2 @@
 # pocket-signals-bot
-Personal Pocket Option signals bot.
+Personal Pocket Option signals bot
